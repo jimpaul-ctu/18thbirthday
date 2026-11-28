@@ -1,0 +1,3279 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Novy-Ann · 18th Birthday Debut</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alumni+Sans:ital,wght@0,100..900;1,100..900&family=Stack+Sans+Notch:wght@200..700&display=swap" rel="stylesheet">
+
+<style>
+    *,
+*::before,
+*::after {
+  font-family: "Stack Sans Notch", sans-serif !important;
+}
+
+html,
+body,
+h1,
+h2,
+h3,
+p,
+span,
+strong,
+button,
+input,
+textarea,
+select,
+.lead,
+.eyebrow,
+.progress,
+.debut-badge,
+.time-value,
+.time-label,
+.wish strong,
+.wish p,
+.friend strong,
+.friend p,
+.choice-info strong,
+.choice-info p,
+.summary-item strong,
+.summary-item p,
+.love-card p,
+.big-love,
+.note strong,
+.note p,
+.letter p,
+.signature,
+.toast {
+  font-family: "Stack Sans Notch", sans-serif !important;
+}
+  :root {
+    --bg: #f7f4f0;
+    --paper: #ffffff;
+    --ink: #1a1a1a;
+    --brown: #4a2f23;
+    --brown-deep: #31201a;
+    --brown-soft: #7a5c4d;
+    --cream: #f2eae3;
+    --line: #e4dcd4;
+    --muted: #7d716a;
+    --shadow: 0 22px 60px rgba(26, 26, 26, .10);
+    --gradient: linear-gradient(135deg, #4a2f23, #1a1a1a);
+    --gradient-soft: linear-gradient(135deg, #ffffff, #f6efe9);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+  background: var(--bg);
+  color: var(--ink);
+  font: 600 .95rem "Poppins", sans-serif;
+  line-height: 1.65;
+  overflow-x: hidden;
+  transition: background .4s ease, color .4s ease;
+}
+
+h1,
+h2,
+h3,
+p,
+span,
+strong,
+button,
+input,
+textarea,
+select,
+.lead,
+.eyebrow,
+.progress,
+.debut-badge,
+.time-value,
+.time-label,
+.wish strong,
+.wish p,
+.friend strong,
+.friend p,
+.choice-info strong,
+.choice-info p,
+.summary-item strong,
+.summary-item p,
+.love-card p,
+.big-love,
+.note strong,
+.note p,
+.letter p,
+.signature,
+.toast {
+  font: 600 .95rem "Poppins", sans-serif;
+}
+.opening-code {
+  width: 100%;
+  max-width: 280px;
+  margin: 0 auto 18px;
+  padding: 15px 18px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fffdfb;
+  color: var(--ink);
+  font-family: "Stack Sans Notch", sans-serif;
+  font-size: 1rem;
+  text-align: center;
+  letter-spacing: 6px;
+  outline: none;
+}
+
+.opening-code:focus {
+  border-color: var(--brown);
+  box-shadow: 0 0 0 4px rgba(74, 47, 35, .10);
+}
+
+.opening-error {
+  min-height: 22px;
+  margin-top: 14px;
+  color: #b3261e;
+  font-size: .9rem;
+}
+  .opening {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background:
+      radial-gradient(circle at 15% 20%, rgba(74, 47, 35, .12), transparent 45%),
+      radial-gradient(circle at 85% 80%, rgba(26, 26, 26, .10), transparent 45%),
+      var(--bg);
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: 24px;
+    transition: opacity .8s ease, visibility .8s ease;
+  }
+
+  .opening.hidden {
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  .opening-content {
+    max-width: 560px;
+    animation: openingRise 1.1s ease both;
+  }
+
+  .opening-icon {
+    width: 88px;
+    height: 88px;
+    margin: 0 auto 28px;
+    display: grid;
+    place-items: center;
+    border-radius: 30px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    color: var(--brown);
+    box-shadow: var(--shadow);
+    animation: pulse 2.4s ease-in-out infinite;
+  }
+
+  .opening-icon svg {
+    width: 36px;
+    height: 36px;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.06); }
+  }
+
+  .opening h2 {
+   font: 600 .95rem "Poppins", sans-serif;
+    font-size: clamp(2.4rem, 7vw, 3.6rem);
+    line-height: 1.08;
+    margin-bottom: 18px;
+    color: var(--brown-deep);
+  }
+
+  .opening p {
+    color: var(--muted);
+    font-weight: 300;
+    margin-bottom: 34px;
+  }
+
+  .opening-button {
+    padding: 16px 38px;
+    border: none;
+    border-radius: 999px;
+    background: var(--gradient);
+    color: #fff;
+    font: 600 .95rem "Poppins", sans-serif;
+    cursor: pointer;
+    box-shadow: 0 14px 34px rgba(26, 26, 26, .25);
+    transition: transform .25s ease, box-shadow .25s ease;
+  }
+
+  .opening-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 20px 44px rgba(26, 26, 26, .32);
+  }
+
+  @keyframes openingRise {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  .page {
+    display: none;
+    min-height: 100vh;
+    padding: 90px 24px 60px;
+    animation: fadeIn .6s ease both;
+  }
+
+  .page.active {
+    display: block;
+  }
+
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: .72rem;
+    font-weight: 600;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: var(--brown);
+    background: rgba(74, 47, 35, .08);
+    border: 1px solid rgba(74, 47, 35, .18);
+    padding: 8px 16px;
+    border-radius: 999px;
+    margin-bottom: 26px;
+  }
+
+  h1 {
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+    font-size: clamp(3rem, 9vw, 5.8rem);
+    line-height: 1.02;
+    letter-spacing: -.02em;
+    margin-bottom: 22px;
+    color: var(--brown-deep);
+  }
+
+  h2 {
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+    font-size: clamp(2.3rem, 6vw, 3.5rem);
+    line-height: 1.12;
+    margin-bottom: 16px;
+    color: var(--brown-deep);
+  }
+
+  h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 1.65rem;
+    margin-bottom: 8px;
+    color: var(--brown-deep);
+  }
+
+  .lead {
+    color: var(--muted);
+    font-weight: 300;
+    font-size: 1.05rem;
+    max-width: 660px;
+    margin-bottom: 38px;
+  }
+
+  .icon {
+    width: 20px;
+    height: 20px;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .icon.large {
+    width: 42px;
+    height: 42px;
+    stroke-width: 1.4;
+  }
+
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 28px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--paper);
+    color: var(--ink);
+    font: 500 .92rem "Poppins", sans-serif;
+    cursor: pointer;
+    box-shadow: 0 8px 24px rgba(26, 26, 26, .07);
+    transition: background .25s ease, color .25s ease, transform .25s ease, box-shadow .25s ease;
+  }
+
+  .button:hover {
+    background: var(--brown-deep);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(26, 26, 26, .18);
+  }
+
+  .button.primary {
+    background: var(--gradient);
+    color: #fff;
+    border-color: transparent;
+    box-shadow: 0 12px 30px rgba(26, 26, 26, .22);
+  }
+
+  .button.primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 18px 40px rgba(26, 26, 26, .30);
+  }
+
+  .button.small {
+    padding: 11px 22px;
+    font-size: .85rem;
+  }
+
+  .button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 34px;
+  }
+
+  .controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-top: 90px;
+    padding-top: 28px;
+    border-top: 1px solid var(--line);
+  }
+
+  .progress {
+    font-size: .78rem;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .hero {
+    min-height: calc(100vh - 150px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero .lead {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .debut-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 24px;
+    border: 1px solid rgba(74, 47, 35, .18);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, .75);
+    font-size: .78rem;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: var(--brown);
+    margin-bottom: 30px;
+    box-shadow: var(--shadow);
+  }
+
+  .hero-decoration {
+    margin-top: 45px;
+    color: var(--brown);
+    animation: floatIcon 3.5s ease-in-out infinite;
+  }
+
+  @keyframes floatIcon {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  .card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 26px;
+    padding: 32px;
+    box-shadow: var(--shadow);
+  }
+
+  input,
+  textarea,
+  select {
+    width: 100%;
+    padding: 15px 18px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: #fffdfb;
+    color: var(--ink);
+    font: 400 .95rem "Poppins", sans-serif;
+    outline: none;
+    transition: border-color .25s ease, box-shadow .25s ease;
+  }
+
+  input:focus,
+  textarea:focus,
+  select:focus {
+    border-color: var(--brown);
+    box-shadow: 0 0 0 4px rgba(74, 47, 35, .10);
+  }
+
+  textarea {
+    min-height: 130px;
+    resize: vertical;
+  }
+
+  .form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+  }
+
+  .countdown-layout {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 40px;
+    align-items: start;
+  }
+
+  .date-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+  }
+
+  .countdown {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .time-box {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 32px 16px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    animation: riseIn .7s ease both;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .time-box::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--gradient-soft);
+    opacity: .8;
+    z-index: -1;
+  }
+
+  .time-box:nth-child(2) { animation-delay: .1s; }
+  .time-box:nth-child(3) { animation-delay: .2s; }
+  .time-box:nth-child(4) { animation-delay: .3s; }
+
+  @keyframes riseIn {
+    from {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  .time-value {
+    font-family: "Playfair Display", serif;
+    font-size: 3.2rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--brown-deep);
+  }
+
+  .time-label {
+    margin-top: 10px;
+    font-size: .7rem;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+  }
+
+  .photo {
+    position: relative;
+    overflow: hidden;
+    border-radius: 24px;
+    border: 1px solid var(--line);
+    aspect-ratio: 3 / 4;
+    background: var(--cream);
+    cursor: pointer;
+    animation: photoIn .7s ease both;
+    box-shadow: var(--shadow);
+  }
+
+  .photo.wide {
+    grid-column: span 2;
+    aspect-ratio: 6 / 4;
+  }
+
+  .photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .7s ease, filter .4s ease;
+  }
+
+  .photo:hover img {
+    transform: scale(1.06);
+    filter: saturate(1.05);
+  }
+
+  .photo span {
+    position: absolute;
+    left: 14px;
+    bottom: 14px;
+    padding: 8px 16px;
+    background: rgba(255, 255, 255, .94);
+    border-radius: 999px;
+    font-size: .75rem;
+    font-weight: 500;
+    color: var(--ink);
+  }
+
+  @keyframes photoIn {
+    from {
+      opacity: 0;
+      transform: scale(.94);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  .timeline {
+    position: relative;
+    margin-top: 10px;
+    padding-left: 34px;
+  }
+
+  .timeline::before {
+    content: "";
+    position: absolute;
+    left: 10px;
+    top: 8px;
+    bottom: 8px;
+    width: 2px;
+    background: linear-gradient(180deg, var(--brown), var(--ink));
+    border-radius: 999px;
+  }
+
+  .timeline-item {
+    position: relative;
+    margin-bottom: 34px;
+    opacity: 0;
+    transform: translateX(-16px);
+    transition: opacity .7s ease, transform .7s ease;
+  }
+
+  .timeline-item.visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  .timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -30px;
+    top: 9px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--brown);
+    border: 3px solid var(--bg);
+    box-shadow: 0 0 0 4px rgba(74, 47, 35, .12);
+  }
+
+  .timeline-item strong {
+    display: block;
+    font-family: "Playfair Display", serif;
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+    color: var(--brown-deep);
+  }
+
+  .timeline-item p {
+    color: var(--muted);
+    max-width: 660px;
+  }
+
+  .split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+  }
+
+  .wish-list {
+    display: grid;
+    gap: 12px;
+    max-height: 460px;
+    overflow-y: auto;
+    padding-right: 6px;
+  }
+
+  .empty-state {
+    text-align: center;
+    padding: 45px 20px;
+    color: var(--muted);
+    background: var(--bg);
+    border: 1px dashed var(--line);
+    border-radius: 20px;
+  }
+
+  .wish {
+    background: var(--gradient-soft);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 18px 22px;
+    animation: appear .45s ease both;
+  }
+
+  .wish strong {
+    display: block;
+    font-family: "Playfair Display", serif;
+    font-size: 1.2rem;
+    margin-bottom: 4px;
+    color: var(--brown-deep);
+  }
+
+  .wish p {
+    color: var(--muted);
+    font-size: .94rem;
+  }
+
+  @keyframes appear {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  .friend-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .friend {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    animation: appear .45s ease both;
+    transition: transform .3s ease, box-shadow .3s ease;
+  }
+
+  .friend:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+  }
+
+  .friend-avatar {
+    flex-shrink: 0;
+    width: 50px;
+    height: 50px;
+    display: grid;
+    place-items: center;
+    border-radius: 18px;
+    background: var(--gradient-soft);
+    border: 1px solid var(--line);
+    color: var(--brown);
+  }
+
+  .friend strong {
+    display: block;
+    font-family: "Playfair Display", serif;
+    font-size: 1.25rem;
+    color: var(--brown-deep);
+  }
+
+  .friend p {
+    color: var(--muted);
+    font-size: .88rem;
+  }
+
+  .location-grid,
+  .cake-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+
+  .choice {
+    position: relative;
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    overflow: hidden;
+    background: var(--paper);
+    cursor: pointer;
+    transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+  }
+
+  .choice:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+  }
+
+  .choice.selected {
+    border-color: var(--brown);
+    box-shadow: 0 0 0 4px rgba(74, 47, 35, .14);
+  }
+
+  .choice img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+  }
+
+  .choice-info {
+    padding: 16px 18px;
+  }
+
+  .choice-info strong {
+    display: block;
+    font-family: "Playfair Display", serif;
+    font-size: 1.25rem;
+    color: var(--brown-deep);
+  }
+
+  .choice-info p {
+    color: var(--muted);
+    font-size: .88rem;
+    margin-top: 4px;
+  }
+
+  .choice-check {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 34px;
+    height: 34px;
+    display: none;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--brown);
+    color: #fff;
+    box-shadow: 0 8px 20px rgba(26, 26, 26, .22);
+  }
+
+  .choice.selected .choice-check {
+    display: grid;
+  }
+
+  .summary {
+    display: grid;
+    gap: 12px;
+  }
+
+  .summary-item {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    background: var(--gradient-soft);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 16px 20px;
+  }
+
+  .summary-item strong {
+    display: block;
+    font-family: "Playfair Display", serif;
+    font-size: 1.15rem;
+    color: var(--brown-deep);
+  }
+
+  .summary-item p {
+    color: var(--muted);
+    font-size: .92rem;
+  }
+
+  .love-page {
+    min-height: calc(100vh - 150px);
+    display: flex;
+    align-items: center;
+  }
+
+  .love-card {
+    width: 100%;
+    max-width: 780px;
+    margin: 0 auto;
+    text-align: center;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 32px;
+    padding: 60px 42px;
+    box-shadow: var(--shadow);
+    animation: fadeIn .7s ease both;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .love-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(circle at 10% 10%, rgba(74, 47, 35, .10), transparent 40%),
+      radial-gradient(circle at 90% 90%, rgba(26, 26, 26, .08), transparent 40%);
+    z-index: -1;
+  }
+
+  .love-card p {
+    font-family: "Playfair Display", serif;
+    font-size: 1.45rem;
+    line-height: 1.75;
+    color: #4a3a35;
+    margin-bottom: 26px;
+  }
+
+  .big-love {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(2.4rem, 7vw, 3.8rem);
+    font-weight: 700;
+    color: var(--brown-deep);
+    margin-bottom: 28px;
+  }
+
+  .folder-page {
+    min-height: calc(100vh - 150px);
+    display: flex;
+    align-items: center;
+  }
+
+  .folder-card {
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+    text-align: center;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 30px;
+    padding: 50px 38px;
+    box-shadow: var(--shadow);
+  }
+
+  .folder-icon {
+    width: 76px;
+    height: 76px;
+    margin: 0 auto 20px;
+    display: grid;
+    place-items: center;
+    border-radius: 24px;
+    background: var(--gradient-soft);
+    border: 1px solid var(--line);
+    color: var(--brown);
+    animation: pulse 2.6s ease-in-out infinite;
+  }
+
+  .code-input {
+    max-width: 240px;
+    margin: 24px auto 0;
+    text-align: center;
+    letter-spacing: 10px;
+  }
+
+  .theme-panel {
+    position: fixed;
+    right: 22px;
+    bottom: 90px;
+    z-index: 1200;
+    width: 290px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 20px;
+    box-shadow: var(--shadow);
+    display: none;
+  }
+
+  .theme-panel.open {
+    display: block;
+    animation: appear .35s ease both;
+  }
+
+  .theme-swatches {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin: 16px 0;
+  }
+
+  .swatch {
+    height: 40px;
+    border-radius: 14px;
+    border: 1px solid var(--line);
+    cursor: pointer;
+    transition: transform .2s ease;
+  }
+
+  .swatch:hover {
+    transform: translateY(-3px);
+  }
+
+  .custom-colors {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .theme-button {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 1100;
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--paper);
+    color: var(--ink);
+    cursor: pointer;
+    box-shadow: var(--shadow);
+    transition: transform .25s ease;
+  }
+
+  .theme-button:hover {
+    transform: translateY(-3px);
+  }
+
+  .modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1500;
+    display: none;
+    place-items: center;
+    padding: 24px;
+    background: rgba(26, 26, 26, .45);
+    backdrop-filter: blur(6px);
+  }
+
+  .modal.open {
+    display: grid;
+    animation: fadeIn .35s ease both;
+  }
+
+  .modal-card {
+    width: min(720px, 100%);
+    max-height: 85vh;
+    overflow-y: auto;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 30px;
+    padding: 42px 34px;
+    box-shadow: var(--shadow);
+    text-align: center;
+    animation: modalIn .45s ease both;
+  }
+#page1 .container { position: relative; }
+
+.tulip-side {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 250px;
+  padding: 18px 22px 24px;
+  text-align: center;
+  background: var(--gradient-soft);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  z-index: 50;
+}
+
+.tulip-side.dragging {
+  cursor: grabbing;
+  box-shadow: 0 30px 70px rgba(26, 26, 26, .22);
+  transition: none;
+}
+
+.tulip-side::before {
+  content: "18th Birthday";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  padding: 6px 16px;
+  font-family: "Poppins", sans-serif !important;
+  font-size: .68rem;
+  font-weight: 500;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--brown);
+  background: #f2eae3;
+  border: 1px solid rgba(74, 47, 35, .18);
+  border-radius: 999px;
+  box-shadow: 0 6px 16px rgba(26, 26, 26, .08);
+}
+
+.tulip-side img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0;
+  pointer-events: none;
+  animation: floatIcon 3.5s ease-in-out infinite;
+}
+
+.tulip-side p,
+.tulip-side p * {
+  font-family: "Poppins", sans-serif !important;
+  font-size: .92rem;
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--brown-deep);
+  margin: 0 0 12px !important;
+}
+
+.tulip-side p strong {
+  display: block;
+  font-family: "Poppins", sans-serif !important;
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 4px !important;
+  color: var(--brown);
+}
+
+@media (max-width: 1100px) {
+  .tulip-side { width: 210px; }
+}
+
+@media (max-width: 900px) {
+  .tulip-side {
+    position: relative;
+    transform: none;
+    width: 100%;
+    max-width: 280px;
+    margin: 40px auto 0;
+  }
+}
+  @keyframes modalIn {
+    from {
+      opacity: 0;
+      transform: translateY(30px) scale(.96);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  .modal-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 20px;
+    display: grid;
+    place-items: center;
+    border-radius: 24px;
+    background: var(--gradient-soft);
+    border: 1px solid var(--line);
+    color: var(--brown);
+  }
+
+  .notes {
+    text-align: left;
+    margin-top: 28px;
+  }
+
+  .note {
+    background: var(--gradient-soft);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 22px 24px;
+    margin-bottom: 14px;
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    animation: appear .5s ease both;
+  }
+
+  .note-icon {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border-radius: 16px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    color: var(--brown);
+  }
+
+  .note strong {
+    display: block;
+    font-family: "Playfair Display", serif;
+    font-size: 1.25rem;
+    margin-bottom: 5px;
+    color: var(--brown-deep);
+  }
+
+  .note p {
+    color: var(--muted);
+    font-size: .95rem;
+  }
+
+  .letter-page {
+    min-height: calc(100vh - 150px);
+    display: flex;
+    align-items: center;
+  }
+
+  .letter {
+    width: 100%;
+    max-width: 740px;
+    margin: 0 auto;
+    text-align: center;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 30px;
+    padding: 55px 40px;
+    box-shadow: var(--shadow);
+  }
+
+  .letter p {
+    font-family: "Playfair Display", serif;
+    font-size: 1.4rem;
+    line-height: 1.75;
+    color: #4a3a35;
+    margin-bottom: 26px;
+  }
+
+  .signature {
+    font-family: "Playfair Display", serif;
+    font-size: 1.5rem;
+    color: var(--brown);
+    margin-bottom: 30px;
+  }
+
+  .confetti {
+    position: fixed;
+    top: -18px;
+    width: 8px;
+    height: 14px;
+    border-radius: 3px;
+    z-index: 999;
+    pointer-events: none;
+    animation: fall linear forwards;
+  }
+
+  @keyframes fall {
+    to {
+      transform: translateY(105vh) rotate(540deg);
+      opacity: 0;
+    }
+  }
+
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: 32px;
+    transform: translateX(-50%) translateY(20px);
+    background: var(--brown-deep);
+    color: #fff;
+    padding: 13px 24px;
+    border-radius: 999px;
+    font-size: .88rem;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .3s ease, transform .3s ease;
+    z-index: 1000;
+  }
+
+  .toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+
+  @media (max-width: 900px) {
+    .gallery,
+    .location-grid,
+    .cake-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .photo.wide {
+      grid-column: span 2;
+    }
+
+    .friend-list {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 760px) {
+    .page {
+      padding: 60px 18px 45px;
+    }
+
+    .countdown-layout,
+    .split {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    .gallery,
+    .location-grid,
+    .cake-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .photo,
+    .photo.wide {
+      grid-column: auto;
+      aspect-ratio: 4 / 3;
+    }
+
+    .controls {
+      margin-top: 60px;
+      flex-direction: column;
+    }
+
+    .controls .button {
+      width: 100%;
+    }
+
+    .love-card,
+    .folder-card,
+    .modal-card,
+    .letter {
+      padding: 38px 24px;
+    }
+
+    .theme-panel {
+      right: 14px;
+      bottom: 90px;
+      width: calc(100% - 28px);
+    }
+  }
+
+  .game-card {
+    text-align: center;
+  }
+
+  .game-top {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+
+  .game-stat {
+    background: var(--gradient-soft);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 14px;
+  }
+
+  .game-stat span {
+    display: block;
+    font-size: .72rem;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .game-stat strong {
+    display: block;
+    margin-top: 6px;
+    font-size: 1.6rem;
+    color: var(--brown-deep);
+  }
+
+  .game-area {
+    position: relative;
+    min-height: 380px;
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    background: var(--gradient-soft);
+    overflow: hidden;
+  }
+
+  .game-start {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: 24px;
+    background: rgba(255, 255, 255, .72);
+    z-index: 5;
+  }
+
+  .game-heart {
+    position: absolute;
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    border: none;
+    border-radius: 50%;
+    background: var(--brown);
+    color: #fff;
+    cursor: pointer;
+    box-shadow: 0 10px 24px rgba(26, 26, 26, .18);
+    animation: heartPop .35s ease both;
+  }
+
+  .game-heart svg {
+    width: 24px;
+    height: 24px;
+    fill: currentColor;
+    stroke: none;
+  }
+
+  .game-heart.bonus {
+    background: #d64550;
+  }
+
+  @keyframes heartPop {
+    from {
+      transform: scale(.4);
+      opacity: 0;
+    }
+    to {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+
+  .game-message {
+    margin-top: 18px;
+    font-weight: 600;
+    color: var(--brown-deep);
+  }
+
+  @media (max-width: 760px) {
+    .game-area {
+      min-height: 320px;
+    }
+  }
+
+</style>
+</head>
+<body>
+
+<div class="opening" id="opening">
+  <div class="opening-content">
+    <div class="opening-icon">
+      <svg viewBox="0 0 24 24">
+        <rect x="4" y="10" width="16" height="10" rx="3"/>
+        <path d="M8 10V7a4 4 0 018 0v3"/>
+      </svg>
+    </div>
+
+    <h2>Private Surprise</h2>
+    <p>
+      This page is made for one special person only.<br>
+      Please enter the privacy code to continue.
+    </p>
+
+    <input
+      type="password"
+      class="opening-code"
+      id="accessCode"
+      placeholder="Enter privacy code"
+      maxlength="6"
+      autocomplete="off"
+    >
+
+    <button class="opening-button" onclick="unlockWebsite()">
+      Tuploka
+    </button>
+
+    <p class="opening-error" id="accessError"></p>
+  </div>
+</div>
+
+<section class="page" id="page1">
+  <div class="container">
+    <div class="tulip-side">
+        <p>Happy 18th Birthday, Mommy! May this new chapter bloom with love, joy, and beautiful beginnings. 🌷</p>
+  <img src="ElevenLabs_Background_removal.png" alt="Pink tulips">
+</div>
+    <div class="hero">
+      <span class="debut-badge">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M12 3l2.2 5.6L20 10l-4.4 3.4L17 20l-5-3-5 3 1.4-6.6L4 10l5.8-1.4z"/></svg>
+        18th Birthday Debut
+      </span>
+
+      <h1>Happy Birthday,<br>Novy-Ann</h1>
+
+      <p class="lead">
+        I made this entire website for you because I wanted you to feel special on
+        your birthday. I hope you know how much you mean to me and how much I
+        love you.
+      </p>
+
+      <div class="button-group" style="justify-content: center;">
+        <button class="button primary" onclick="nextPage()">
+          Begin your surprise
+          <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+
+        <button class="button" onclick="celebrate()">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M12 3v4M5.6 5.6l2.8 2.8M18.4 5.6l-2.8 2.8M4 18h16M7 14h10M9 10h6"/></svg>
+          Celebrate
+        </button>
+      </div>
+
+      <div class="hero-decoration">
+        <svg class="icon large" viewBox="0 0 24 24"><path d="M12 21s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.6-7 10-7 10z"/></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="page2">
+  <div class="container">
+    <span class="eyebrow">Page two</span>
+    <h2>Counting down to November 28</h2>
+    <p class="lead">
+      The countdown is already set for Novy-Ann’s birthday on November 28.
+    </p>
+
+    <div class="countdown-layout">
+      <div class="card">
+        <h3>Birthday date</h3>
+        <p style="color: var(--muted); font-size: .95rem;">
+          The default date is November 28. You can change it if needed.
+        </p>
+
+        <div class="date-row">
+          <input type="date" id="birthdayDate">
+          <button class="button" onclick="setBirthday()">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+            Set
+          </button>
+        </div>
+
+        <div class="button-group" style="margin-top: 24px;">
+          <button class="button small" onclick="resetBirthday()">Reset to Nov 28</button>
+          <button class="button small" onclick="celebrate()">Celebrate</button>
+        </div>
+      </div>
+
+      <div class="countdown">
+        <div class="time-box">
+          <div class="time-value" id="days">--</div>
+          <div class="time-label">Days</div>
+        </div>
+        <div class="time-box">
+          <div class="time-value" id="hours">--</div>
+          <div class="time-label">Hours</div>
+        </div>
+        <div class="time-box">
+          <div class="time-value" id="minutes">--</div>
+          <div class="time-label">Minutes</div>
+        </div>
+        <div class="time-box">
+          <div class="time-value" id="seconds">--</div>
+          <div class="time-label">Seconds</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="button" onclick="previousPage()">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+        Back
+      </button>
+
+      <span class="progress">Page 2 of 9</span>
+
+      <button class="button primary" onclick="nextPage()">
+        Next
+        <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="page3">
+  <div class="container">
+    <span class="eyebrow">Page three</span>
+    <h2>Little memories</h2>
+    <p class="lead">
+      Ten little moments, each one worth keeping.
+    </p>
+
+    <div class="button-group">
+      <button class="button small" onclick="shuffleGallery()">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M16 3h5v5M21 3l-7 7M8 21H3v-5M3 21l7-7M16 21h5v-5M21 21l-7-7M8 3H3v5M3 3l7 7"/></svg>
+        Shuffle photos
+      </button>
+
+      <button class="button small" onclick="openRandomPhoto()">
+        <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="11" r="2"/><path d="M21 16l-5-5-5 5-3-3-5 5"/></svg>
+        Random memory
+      </button>
+
+      <button class="button small" onclick="celebrate()">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M12 3v4M5.6 5.6l2.8 2.8M18.4 5.6l-2.8 2.8M4 18h16M7 14h10M9 10h6"/></svg>
+        Celebrate
+      </button>
+    </div>
+
+    <div class="gallery" id="gallery"></div>
+
+    <div class="controls">
+      <button class="button" onclick="previousPage()">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+        Back
+      </button>
+
+      <span class="progress">Page 3 of 9</span>
+
+      <button class="button primary" onclick="nextPage()">
+        Next
+        <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="page4">
+  <div class="container">
+    <span class="eyebrow">Page four</span>
+    <h2>Reasons You are loved</h2>
+    <p class="lead">
+      Just a few of the many reasons why you are special to me.
+    </p>
+
+    <div class="button-group">
+      <button class="button small" onclick="showRandomReason()">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M12 21s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.6-7 10-7 10z"/></svg>
+        Show a reason
+      </button>
+
+      <button class="button small" onclick="celebrate()">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M12 3v4M5.6 5.6l2.8 2.8M18.4 5.6l-2.8 2.8M4 18h16M7 14h10M9 10h6"/></svg>
+        Celebrate
+      </button>
+    </div>
+
+    <div class="timeline" id="reasonTimeline"></div>
+
+    <div class="controls">
+      <button class="button" onclick="previousPage()">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+        Back
+      </button>
+
+      <span class="progress">Page 4 of 9</span>
+
+      <button class="button primary" onclick="nextPage()">
+        Next
+        <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="page5">
+  <div class="container">
+    <span class="eyebrow">Page five</span>
+    <h2>Leave a birthday wish</h2>
+    <p class="lead">
+      Write a message mommy. Your wish will appear in the wish wall and will
+      be sent to your daddy jim through gmail.
+    </p>
+
+    <div class="split">
+      <div class="card">
+        <h3>Write a wish</h3>
+
+        <div class="form">
+          <input type="text" id="wishName" placeholder="Your name">
+          <textarea id="wishText" placeholder="Write something sweet, funny, or heartfelt…"></textarea>
+
+          <div class="button-group" style="margin-bottom: 0;">
+            <button class="button primary" onclick="addWish(this)">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+              Add and send wish
+            </button>
+
+            <button class="button" onclick="clearWishForm()">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></svg>
+              Clear
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Wish wall</h3>
+        <div class="wish-list" id="wishList">
+          <div class="empty-state" id="emptyWishes">
+            No wishes yet.<br>Your wish will appear here after you add it.
+          </div>
+        </div>
+
+        <div class="button-group" style="margin-top: 20px;">
+          <button class="button small" onclick="clearWishes()">Clear wishes</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="button" onclick="previousPage()">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+        Back
+      </button>
+
+      <span class="progress">Page 5 of 9</span>
+
+      <button class="button primary" onclick="nextPage()">
+        Next
+        <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="page6">
+  <div class="container">
+    <span class="eyebrow">Page six</span>
+    <h2>Important people</h2>
+    <p class="lead">
+      Add someone who are important to You. Each added will be sent
+      to your daddy jim.
+    </p>
+
+    <div class="split">
+      <div class="card">
+        <h3>Add a friend</h3>
+        <p style="color: var(--muted); font-size: .95rem;">
+          Enter their name and choose how they are important to You.
+        </p>
+
+        <div class="form">
+          <input type="text" id="friendName" placeholder="Friend’s name">
+
+          <select id="friendRole">
+            <option value="Best friend">Best friend</option>
+            <option value="Close friend">Close friend</option>
+            <option value="Childhood friend">Childhood friend</option>
+            <option value="Classmate">Classmate</option>
+            <option value="Family">Family</option>
+            <option value="Special someone">Special someone</option>
+            <option value="Other">Other</option>
+          </select>
+
+          <div class="button-group" style="margin-bottom: 0;">
+            <button class="button primary" onclick="addFriend(this)">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+              Add and send friend
+            </button>
+
+            <button class="button" onclick="clearFriendForm()">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></svg>
+              Clear
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Important friends</h3>
+        <div class="friend-list" id="friendList"></div>
+
+        <div class="button-group" style="margin-top: 20px;">
+          <button class="button small" onclick="resetFriends()">Reset friends</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="button" onclick="previousPage()">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+        Back
+      </button>
+
+      <span class="progress">Page 6 of 9</span>
+
+      <button class="button primary" onclick="nextPage()">
+        Next
+        <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="page7">
+  <div class="container">
+    <span class="eyebrow">Page seven</span>
+    <h2>You can choose here your desire theme celebration</h2>
+    <p class="lead">
+      Choose where you would love to celebrate, pick a cake you like, set the
+      time, and add the people who should be there.
+    </p>
+
+    <div class="card" style="margin-bottom: 28px;">
+      <h3>Choose a location</h3>
+      <p style="color: var(--muted); font-size: .95rem; margin-bottom: 18px;">
+        Select the preferred place to celebrate his birthday.
+      </p>
+
+      <div class="location-grid" id="locationGrid"></div>
+
+      <div class="form" style="margin-top: 24px;">
+        <input type="text" id="customLocation" placeholder="Or type a custom location…">
+      </div>
+    </div>
+
+    <div class="card" style="margin-bottom: 28px;">
+      <h3>Choose a cake</h3>
+      <p style="color: var(--muted); font-size: .95rem; margin-bottom: 18px;">
+        Pick a cake based on the pictures below.
+      </p>
+
+      <div class="cake-grid" id="cakeGrid"></div>
+    </div>
+
+    <div class="card">
+      <h3>Celebration details</h3>
+
+      <div class="form">
+        <input type="time" id="celebrationTime">
+        <input type="number" id="guestCount" placeholder="Number of guests" min="1">
+        <textarea id="celebrationNote" placeholder="Add a celebration note, theme, or special request…"></textarea>
+
+        <div class="button-group" style="margin-bottom: 0;">
+          <button class="button primary" onclick="saveCelebration()">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+            Save celebration plan
+          </button>
+
+          <button class="button" onclick="sendAllAnswers(this)">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
+            Send all answers
+          </button>
+
+          <button class="button" onclick="sendToGmail()">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 7l8 6 8-6"/></svg>
+            Send to Gmail
+          </button>
+
+          <button class="button" onclick="clearCelebration()">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></svg>
+            Clear plan
+          </button>
+        </div>
+      </div>
+
+      <div class="summary" id="celebrationSummary" style="margin-top: 28px;"></div>
+    </div>
+
+    <div class="controls">
+      <button class="button" onclick="previousPage()">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+        Back
+      </button>
+
+      <span class="progress">Page 7 of 9</span>
+
+      <button class="button primary" onclick="nextPage()">
+        Next
+        <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="page8">
+  <div class="container">
+    <div class="love-page">
+      <div class="love-card">
+        <span class="eyebrow">A message from me</span>
+        <h2>I made this just for you Mommy</h2>
+
+        <p>
+          I created this whole birthday website because I wanted you to have something
+          personal on your 18th birthday. Every photo, wish, note, and little
+          detail here was made with you in mind.
+        </p>
+
+        <p>
+          I hope you always remember how loved you are. You bring so much
+          warmth, kindness, and light into my life, and I am grateful for every
+          moment I get to share with you.
+        </p>
+
+        <div class="big-love">I LOVE YOU SO MUCH</div>
+
+        <div class="button-group" style="justify-content: center;">
+          <button class="button primary" onclick="celebrate()">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M12 3v4M5.6 5.6l2.8 2.8M18.4 5.6l-2.8 2.8M4 18h16M7 14h10M9 10h6"/></svg>
+            Celebrate
+          </button>
+
+          <button class="button" onclick="nextPage()">
+            Continue
+            <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="button" onclick="previousPage()">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+        Back
+      </button>
+
+      <span class="progress">Page 8 of 9</span>
+
+      <button class="button primary" onclick="nextPage()">
+        Next
+        <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="page9">
+  <div class="container">
+    <div class="folder-page">
+      <div class="folder-card">
+        <div class="folder-icon">
+          <svg class="icon large" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="3"/><path d="M8 10V7a4 4 0 018 0v3"/></svg>
+        </div>
+
+        <span class="eyebrow">Private folder</span>
+        <h2>Notes for You</h2>
+        <p class="lead" style="margin-bottom: 0;">
+          This folder contains notes written for you mommy. Chat me if you want to know the privacy code and say "iloveyou daddy jim"
+          to open it.
+        </p>
+
+        <input type="password" class="code-input" id="privacyCode" placeholder="• •" maxlength="2">
+        <br><br>
+
+        <button class="button primary" onclick="unlockFolder()">
+          <svg class="icon" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="3"/><path d="M8 10V7a4 4 0 018 0v3"/></svg>
+          Unlock folder
+        </button>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="button" onclick="previousPage()">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+        Back
+      </button>
+
+      <span class="progress">Page 9 of 9</span>
+
+      <button class="button primary" onclick="nextPage()">
+        Next
+        <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="page10">
+  <div class="container">
+    <div class="letter-page">
+      <div class="letter">
+        <span class="eyebrow">One last thing</span>
+        <h2>For your 18th year Mommy</h2>
+
+        <p id="finalMessage">
+          Happy 18th birthday, Mommy. I made this for you because I love you so
+          much. May this new chapter bring you peace, courage, joy, and every
+          beautiful thing you deserve. Never forget how loved you are, how much
+          light you bring, and how special you are to me, and then hopefully we will meet na because i miss you so much na.
+        </p>
+
+        <div class="signature">With all my love</div>
+
+        <div class="button-group" style="justify-content: center;">
+          <button class="button primary" onclick="celebrate()">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M12 3v4M5.6 5.6l2.8 2.8M18.4 5.6l-2.8 2.8M4 18h16M7 14h10M9 10h6"/></svg>
+            Celebrate
+          </button>
+
+          <button class="button" onclick="newMessage()">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M12 3l2.2 5.6L20 10l-4.4 3.4L17 20l-5-3-5 3 1.4-6.6L4 10l5.8-1.4z"/></svg>
+            New message
+          </button>
+
+          <button class="button" onclick="copyMessage()">
+            <svg class="icon" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V5a2 2 0 012-2h8"/></svg>
+            Copy message
+          </button>
+
+          <button class="button" onclick="sharePage()">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M12 16V4M8 8l4-4 4 4M4 16v3a2 2 0 002 2h12a2 2 0 002-2v-3"/></svg>
+            Share page
+          </button>
+
+          <button class="button" onclick="openThemePanel()">
+            <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+            Choose theme
+          </button>
+
+          <button class="button" onclick="goToPage(11)">
+            Play birthday game
+          </button>
+
+          <button class="button" onclick="goToPage(1)">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
+            Start again
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="button" onclick="previousPage()">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+        Back
+      </button>
+
+      <span class="progress">Page 10 of 10</span>
+
+      <button class="button" onclick="goToPage(1)">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
+        Start again
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="page11">
+  <div class="container">
+    <span class="eyebrow">Birthday game</span>
+    <h2>Novy-Ann’s Birthday Challenge</h2>
+    <p class="lead">
+      Catch as many hearts as you can in 30 seconds. Reach 15 points to win!
+    </p>
+
+    <div class="card game-card">
+      <div class="game-top">
+        <div class="game-stat">
+          <span>Score</span>
+          <strong id="gameScore">0</strong>
+        </div>
+
+        <div class="game-stat">
+          <span>Time</span>
+          <strong id="gameTime">30</strong>
+        </div>
+
+        <div class="game-stat">
+          <span>Best</span>
+          <strong id="gameBest">0</strong>
+        </div>
+      </div>
+
+      <div class="game-area" id="gameArea">
+        <div class="game-start" id="gameStart">
+          <h3>Ready to play?</h3>
+          <p>Tap or click the hearts before they disappear.</p>
+          <button class="button primary" onclick="startBirthdayGame()">
+            Start game
+          </button>
+        </div>
+      </div>
+
+      <div class="game-message" id="gameMessage">
+        Good luck!
+      </div>
+
+      <div class="button-group" style="justify-content: center;">
+        <button class="button" onclick="previousPage()">
+          Back
+        </button>
+
+        <button class="button primary" onclick="nextPage()">
+          Next
+          <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="theme-panel" id="themePanel">
+  <h3>Choose a theme</h3>
+  <p style="color: var(--muted); font-size: .88rem;">
+    Pick a preset color or create your own. Your theme choice will be sent with
+    the celebration answers.
+  </p>
+
+  <div class="theme-swatches">
+    <div class="swatch" style="background: #4a2f23;" onclick="applyPresetTheme('Dark Brown')"></div>
+    <div class="swatch" style="background: #1a1a1a;" onclick="applyPresetTheme('Black')"></div>
+    <div class="swatch" style="background: #ffffff;" onclick="applyPresetTheme('White')"></div>
+    <div class="swatch" style="background: #7a5c4d;" onclick="applyPresetTheme('Warm Brown')"></div>
+  </div>
+
+  <div class="custom-colors">
+    <input type="color" id="accentColor" value="#4a2f23" onchange="applyCustomTheme()">
+    <input type="color" id="backgroundColor" value="#f7f4f0" onchange="applyCustomTheme()">
+  </div>
+
+  <div class="button-group" style="margin-top: 16px; margin-bottom: 0;">
+    <button class="button small" onclick="resetTheme()">Reset</button>
+    <button class="button small" onclick="closeThemePanel()">Close</button>
+  </div>
+</div>
+
+<button class="theme-button" onclick="toggleThemePanel()">
+  <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+</button>
+
+<div class="modal" id="notesModal">
+  <div class="modal-card">
+    <div class="modal-icon">
+      <svg class="icon large" viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>
+    </div>
+
+    <span class="eyebrow">Private folder unlocked</span>
+    <h2>Notes for Novy-Ann</h2>
+    <p class="lead" style="margin-bottom: 0;">
+      These notes were written for you. Take your time reading them.
+    </p>
+
+    <div class="notes" id="modalNotes"></div>
+
+    <div class="button-group" style="justify-content: center; margin-top: 30px;">
+      <button class="button primary" onclick="closeModalAndNext()">
+        Next
+        <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+
+      <button class="button" onclick="closeModal()">
+        Close
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+  emailjs.init({
+    publicKey: "x9dhzR41y1Wx1zePA"
+  });
+
+  const EMAILJS_SERVICE_ID = "service_yhlix4r";
+  const EMAILJS_TEMPLATE_ID = "template_hw85q7i";
+  const GMAIL_RECIPIENT = "orchestratorweb@gmail.com";
+
+  const pages = document.querySelectorAll(".page");
+  const progress = document.querySelectorAll(".progress");
+  const gallery = document.getElementById("gallery");
+  const toast = document.getElementById("toast");
+  const privacyCode = document.getElementById("privacyCode");
+  const notesModal = document.getElementById("notesModal");
+  const modalNotes = document.getElementById("modalNotes");
+  const reasonTimeline = document.getElementById("reasonTimeline");
+  const friendList = document.getElementById("friendList");
+  const themePanel = document.getElementById("themePanel");
+  const locationGrid = document.getElementById("locationGrid");
+  const cakeGrid = document.getElementById("cakeGrid");
+  const celebrationSummary = document.getElementById("celebrationSummary");
+
+  let currentPage = 1;
+  const totalPages = 10;
+  let currentMonth = new Date().getMonth();
+  let currentYear = new Date().getFullYear();
+
+  const birthdayMonth = 10;
+  const birthdayDay = 28;
+
+  let selectedLocation = null;
+  let selectedCake = null;
+  let selectedTheme = "Dark Brown";
+
+  const photos = [
+    { src: "923465239_1829057904950688_6644051352901762965_n.jpg", caption: "Your Christmas Party" },
+    { src: "926990587_1149353444340748_7089470162878381066_n.jpg", caption: "Your so cute" },
+    { src: "928020263_1529778835870245_8215192363926084239_n.jpg", caption: "Your so classy" },
+    { src: "929815277_828556903686385_477840393023265953_n.jpg", caption: "Damn very blooming" },
+    { src: "929968535_2315198849047205_6106696352162001825_n.jpg", caption: "Damn so hot" },
+    { src: "930873329_1460964145640226_2155040247099403565_n.jpg", caption: "Super Sexy" },
+    { src: "931313372_3276833375855852_5842989417994152660_n.jpg", caption: "New swim wear Very Attractive" },
+    { src: "932391591_1146413461228734_1486314888747037462_n.jpg", caption: "You're Beautiful even in crouded place" },
+    { src: "933909164_1472674748304002_3254302458830642196_n.jpg", caption: "Damn your height, pretty" },
+    { src: "934174068_1736631071137133_6178343210619340302_n.jpg", caption: "Little angry" },
+   
+  ];
+
+ const reasons = [
+  { title: "Your kindness", text: "You have a very kind heart. You make people feel seen, safe, and cared for." },
+  { title: "Your laugh", text: "Your laugh makes ordinary moments feel brighter and lighter." },
+  { title: "Your strength", text: "You keep growing, learning, and becoming more yourself, even through difficult days." },
+  { title: "Your presence", text: "Life feels warmer and more meaningful simply because of who you are." },
+  { title: "Your dreams", text: "The way you hope, plan, and keep moving toward what matters to you is beautiful." },
+  { title: "Your uniqueness", text: "There is no one else quite like you, and that is one of the best things about you." },
+  { title: "Your caring nature", text: "You care in small ways that mean more than you realize." },
+  { title: "Your smile", text: "Your smile has a way of making people feel comfortable and happy." },
+  { title: "Your resilience", text: "Even when things feel uncertain, you keep showing up and trying." },
+  { title: "Your love", text: "You love deeply, and the people close to you are lucky to feel that love." },
+  { title: "Your simplicity", text: "You make simple moments feel special just by being yourself." },
+  { title: "Your beauty", text: "You are beautiful, not only outside, but in the way you think, feel, and care." }
+];
+  const notes = [
+    {
+      icon: "heart",
+      title: "A note from paul",
+      text: "Mommy, I made this for you because I love you so much. I hope you always remember how loved you are and how much light you bring into my life."
+    },
+    {
+      icon: "star",
+      title: "For your 18th birthday",
+      text: "Eighteen is a beautiful beginning. I hope this year gives you the courage to dream bigger, the peace to trust yourself, and the joy to celebrate every little moment."
+    },
+    {
+      icon: "flower",
+      title: "A little reminder",
+      text: "You do not have to have everything figured out. Take things one day at a time, be gentle with yourself, and keep becoming who you want to be."
+    },
+    {
+      icon: "sparkle",
+      title: "For your debut day",
+      text: "Today is yours. I hope you feel celebrated, cherished, and surrounded by the people who are grateful to have you in their lives."
+    },
+    {
+      icon: "heart",
+      title: "Always",
+      text: "No matter where life takes you, I hope you never forget how much light you bring and how deeply I love you."
+    }
+  ];
+
+  const messages = [
+    "Happy 18th birthday, Mommy. I made this for you because I love you so much. May this new chapter be full of courage, love, and beautiful beginnings.",
+    "Eighteen looks beautiful on you, Mommy. Keep shining and never forget how loved you are.",
+    "May your debut year bring you soft mornings, happy surprises, and dreams coming true.",
+    "Mommy, may you always have the courage to choose yourself and the joy to celebrate every little win.",
+    "I love you so much, Mommy. Here’s to your eighteenth year—full of growth, laughter, love, and unforgettable memories."
+  ];
+
+  const locations = [
+    {
+      id: "beach",
+      name: "Beach celebration",
+      description: "A peaceful sunset celebration by the sea.",
+      image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      id: "garden",
+      name: "Garden party",
+      description: "Flowers, soft lights, and a cozy outdoor setup.",
+      image: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      id: "cafe",
+      name: "Cozy café",
+      description: "A warm, simple celebration with coffee and dessert.",
+      image: "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      id: "home",
+      name: "At home",
+      description: "A comfortable celebration with the people closest to him.",
+      image: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      id: "restaurant",
+      name: "Nice restaurant",
+      description: "A special dinner celebration with good food and memories.",
+      image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      id: "hotel",
+      name: "Hotel staycation",
+      description: "A relaxing birthday getaway with a beautiful room view.",
+      image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80"
+    }
+  ];
+
+  const cakes = [
+    {
+      id: "strawberry",
+      name: "Strawberry cream cake",
+      description: "Soft, sweet, and perfect for a celebration.",
+      image: "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      id: "chocolate",
+      name: "Chocolate cake",
+      description: "Rich, classic, and perfect for chocolate lovers.",
+      image: "https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      id: "flower",
+      name: "Floral birthday cake",
+      description: "Elegant flowers and soft pastel details.",
+      image: "https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      id: "minimal",
+      name: "Minimal cream cake",
+      description: "Clean, simple, and aesthetic.",
+      image: "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      id: "number",
+      name: "Number 18 cake",
+      description: "A beautiful cake made for an 18th birthday debut.",
+      image: "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      id: "fruit",
+      name: "Fruit-topped cake",
+      description: "Fresh, colorful, and light.",
+      image: "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=80"
+    }
+  ];
+
+  const defaultFriends = [
+    { name: "Best Friend", role: "Best friend" },
+    { name: "Close Friend", role: "Close friend" },
+    { name: "Childhood Friend", role: "Childhood friend" },
+    { name: "Family", role: "Family" }
+  ];
+
+  let friends = [...defaultFriends];
+  let wishes = [];
+
+  const icons = {
+    heart: `<svg class="icon" viewBox="0 0 24 24"><path d="M12 21s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.6-7 10-7 10z"/></svg>`,
+    star: `<svg class="icon" viewBox="0 0 24 24"><path d="M12 3l2.2 5.6L20 10l-4.4 3.4L17 20l-5-3-5 3 1.4-6.6L4 10l5.8-1.4z"/></svg>`,
+    flower: `<svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2"/></svg>`,
+    sparkle: `<svg class="icon" viewBox="0 0 24 24"><path d="M12 3v4M10 5h4M12 17v4M10 19h4M5 12h4M7 10v4M15 12h4M17 10v4"/></svg>`,
+    calendar: `<svg class="icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>`,
+    lock: `<svg class="icon" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="3"/><path d="M8 10V7a4 4 0 018 0v3"/></svg>`,
+    person: `<svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>`,
+    location: `<svg class="icon" viewBox="0 0 24 24"><path d="M12 21s-7-5.6-7-11a7 7 0 0114 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>`,
+    cake: `<svg class="icon" viewBox="0 0 24 24"><path d="M4 20h16v-6H4z"/><path d="M4 14c0-2 2-3 4-3s2 1 4 1 2-1 4-1 4 1 4 3"/><path d="M12 3v4"/></svg>`,
+    time: `<svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>`,
+    guests: `<svg class="icon" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 2.7-5 6-5s6 2 6 5"/><path d="M16 11a3 3 0 100-6M18 20c0-2.5-1.5-4-3.5-4.5"/></svg>`,
+    note: `<svg class="icon" viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>`
+  };
+
+  const themes = {
+    "Dark Brown": {
+      accent: "#4a2f23",
+      accentDeep: "#31201a",
+      soft: "#f2eae3",
+      cream: "#f7f4f0"
+    },
+    "Black": {
+      accent: "#1a1a1a",
+      accentDeep: "#000000",
+      soft: "#ececec",
+      cream: "#f5f5f5"
+    },
+    "White": {
+      accent: "#ffffff",
+      accentDeep: "#4a2f23",
+      soft: "#f2eae3",
+      cream: "#ffffff"
+    },
+    "Warm Brown": {
+      accent: "#7a5c4d",
+      accentDeep: "#4a2f23",
+      soft: "#e8dcd2",
+      cream: "#f7f4f0"
+    }
+  };
+
+  const ACCESS_CODE = "102926";
+
+function unlockWebsite() {
+  const enteredCode = document.getElementById("accessCode").value.trim();
+  const errorMessage = document.getElementById("accessError");
+
+  if (enteredCode === ACCESS_CODE) {
+    errorMessage.textContent = "";
+
+    document.getElementById("opening").classList.add("hidden");
+
+    document.getElementById("page1").classList.add("active");
+
+    celebrate();
+    showToast("Welcome. This surprise is for you.");
+  } else {
+    errorMessage.textContent = "Incorrect privacy code. Please try again.";
+    document.getElementById("accessCode").value = "";
+  }
+}
+
+document.getElementById("accessCode").addEventListener("keydown", function (event) {
+  if (event.key === "Enter") {
+    unlockWebsite();
+  }
+});
+  function renderGallery() {
+    gallery.innerHTML = "";
+
+    photos.forEach((photo, index) => {
+      const item = document.createElement("div");
+      item.className = index === 0 ? "photo wide" : "photo";
+      item.style.animationDelay = `${index * .05}s`;
+      item.innerHTML = `
+        <img src="${photo.src}" alt="${photo.caption}">
+        <span>${photo.caption}</span>
+      `;
+      gallery.appendChild(item);
+    });
+  }
+
+  function shuffleGallery() {
+    for (let i = photos.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [photos[i], photos[j]] = [photos[j], photos[i]];
+    }
+
+    renderGallery();
+    showToast("Photos shuffled");
+  }
+
+  function openRandomPhoto() {
+    const photo = photos[Math.floor(Math.random() * photos.length)];
+    window.open(photo.src, "_blank");
+  }
+
+  function renderReasons() {
+    reasonTimeline.innerHTML = "";
+
+    reasons.forEach(reason => {
+      const item = document.createElement("div");
+      item.className = "timeline-item";
+      item.innerHTML = `
+        <strong></strong>
+        <p></p>
+      `;
+
+      item.querySelector("strong").textContent = reason.title;
+      item.querySelector("p").textContent = reason.text;
+
+      reasonTimeline.appendChild(item);
+    });
+
+    observeTimeline();
+  }
+
+  function observeTimeline() {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+        }
+      });
+    }, { threshold: .2 });
+
+    document.querySelectorAll(".timeline-item").forEach(item => {
+      observer.observe(item);
+    });
+  }
+
+  function showRandomReason() {
+    const reason = reasons[Math.floor(Math.random() * reasons.length)];
+    showToast(`${reason.title}: ${reason.text}`);
+  }
+
+  function newMessage() {
+    const message = messages[Math.floor(Math.random() * messages.length)];
+    document.getElementById("finalMessage").textContent = message;
+    showToast("New birthday message added");
+  }
+
+  function copyMessage() {
+    const message = document.getElementById("finalMessage").textContent;
+    navigator.clipboard.writeText(message);
+    showToast("Message copied");
+  }
+
+  function sharePage() {
+    if (navigator.share) {
+      navigator.share({
+        title: "My mommy 18th Birthday Debut",
+        text: "I made a little birthday surprise for you mommy because I love you so much.",
+        url: window.location.href
+      });
+    } else {
+      navigator.clipboard.writeText(window.location.href);
+      showToast("Page link copied");
+    }
+  }
+
+  function getAllAnswers() {
+    const customLocation = document.getElementById("customLocation").value.trim();
+    const birthdayDate = document.getElementById("birthdayDate").value;
+    const time = document.getElementById("celebrationTime").value;
+    const guests = document.getElementById("guestCount").value;
+    const note = document.getElementById("celebrationNote").value.trim();
+
+    const location = customLocation || (selectedLocation ? selectedLocation.name : "Not selected");
+    const locationImage = selectedLocation ? selectedLocation.image : "No location image selected";
+    const cake = selectedCake ? selectedCake.name : "Not selected";
+    const cakeImage = selectedCake ? selectedCake.image : "No cake image selected";
+
+    const friendsText = friends.length
+      ? friends.map(friend => `${friend.name} — ${friend.role}`).join("\n")
+      : "No friends added";
+
+    const wishesText = wishes.length
+      ? wishes.map(wish => `${wish.name}: ${wish.text}`).join("\n\n")
+      : "No wishes submitted yet";
+
+    return {
+      birthday_person: "Novy-Ann",
+      birthday_date: birthdayDate || "November 28",
+      preferred_location: location,
+      location_image: locationImage,
+      chosen_cake: cake,
+      cake_image: cakeImage,
+      celebration_time: time || "Not set",
+      guest_count: guests || "Not set",
+      celebration_note: note || "No additional note",
+      selected_theme: selectedTheme,
+      important_friends: friendsText,
+      birthday_wishes: wishesText,
+      personal_message: "I made this for you mommy because I love you so much.",
+      submitted_at: new Date().toLocaleString()
+    };
+  }
+
+  function createEmailBody(answers) {
+    return `
+Birthday person: ${answers.birthday_person}
+Birthday date: ${answers.birthday_date}
+
+Preferred location: ${answers.preferred_location}
+Location image: ${answers.location_image}
+
+Chosen cake: ${answers.chosen_cake}
+Cake image: ${answers.cake_image}
+
+Celebration time: ${answers.celebration_time}
+Number of guests: ${answers.guest_count}
+Celebration note: ${answers.celebration_note}
+Selected theme: ${answers.selected_theme}
+
+Important friends:
+${answers.important_friends}
+
+Birthday wishes:
+${answers.birthday_wishes}
+
+Personal message:
+${answers.personal_message}
+
+Submitted at: ${answers.submitted_at}
+    `;
+  }
+
+  async function sendEmail(templateParams, button, successMessage) {
+    const originalText = button.innerHTML;
+
+    button.disabled = true;
+    button.innerHTML = "Sending…";
+
+    try {
+      await emailjs.send(
+        EMAILJS_SERVICE_ID,
+        EMAILJS_TEMPLATE_ID,
+        templateParams
+      );
+
+      showToast(successMessage);
+      celebrate();
+    } catch (error) {
+      showToast("EmailJS sending failed");
+      console.error("EmailJS error:", error);
+    } finally {
+      button.disabled = false;
+      button.innerHTML = originalText;
+    }
+  }
+
+  async function addWish(button) {
+    const name = document.getElementById("wishName").value.trim() || "A birthday wish";
+    const text = document.getElementById("wishText").value.trim();
+
+    if (!text) {
+      showToast("Please write a wish first");
+      return;
+    }
+
+    const emptyState = document.getElementById("emptyWishes");
+    if (emptyState) emptyState.remove();
+
+    const wish = document.createElement("div");
+    wish.className = "wish";
+    wish.innerHTML = `
+      <strong></strong>
+      <p></p>
+    `;
+
+    wish.querySelector("strong").textContent = name;
+    wish.querySelector("p").textContent = text;
+
+    document.getElementById("wishList").prepend(wish);
+
+    wishes.push({ name, text });
+
+    clearWishForm();
+
+    const templateParams = {
+      email_type: "Birthday wish",
+      birthday_person: "Novy-Ann",
+      wish_name: name,
+      wish_message: text,
+      submitted_at: new Date().toLocaleString()
+    };
+
+    await sendEmail(templateParams, button, "Wish added and sent");
+  }
+
+  function clearWishForm() {
+    document.getElementById("wishName").value = "";
+    document.getElementById("wishText").value = "";
+  }
+
+  function clearWishes() {
+    wishes = [];
+
+    document.getElementById("wishList").innerHTML = `
+      <div class="empty-state" id="emptyWishes">
+        No wishes yet.<br>Be the first to leave one for Novy-Ann.
+      </div>
+    `;
+
+    showToast("Wishes cleared");
+  }
+
+  function renderFriends() {
+    friendList.innerHTML = "";
+
+    friends.forEach((friend, index) => {
+      const item = document.createElement("div");
+      item.className = "friend";
+      item.style.animationDelay = `${index * .06}s`;
+
+      item.innerHTML = `
+        <div class="friend-avatar">${icons.person}</div>
+        <div>
+          <strong></strong>
+          <p></p>
+        </div>
+      `;
+
+      item.querySelector("strong").textContent = friend.name;
+      item.querySelector("p").textContent = friend.role;
+
+      friendList.appendChild(item);
+    });
+  }
+
+  async function addFriend(button) {
+    const name = document.getElementById("friendName").value.trim();
+    const role = document.getElementById("friendRole").value;
+
+    if (!name) {
+      showToast("Please enter a friend’s name");
+      return;
+    }
+
+    friends.push({ name, role });
+    document.getElementById("friendName").value = "";
+
+    renderFriends();
+
+    const templateParams = {
+      email_type: "Important friend added",
+      birthday_person: "Novy-Ann",
+      friend_name: name,
+      friend_role: role,
+      submitted_at: new Date().toLocaleString()
+    };
+
+    await sendEmail(templateParams, button, `${name} added and sent`);
+  }
+
+  function clearFriendForm() {
+    document.getElementById("friendName").value = "";
+    document.getElementById("friendRole").value = "Best friend";
+  }
+
+  function resetFriends() {
+    friends = [...defaultFriends];
+    renderFriends();
+    showToast("Friends reset");
+  }
+
+  function renderLocations() {
+    locationGrid.innerHTML = "";
+
+    locations.forEach(location => {
+      const item = document.createElement("div");
+      item.className = "choice";
+      item.dataset.id = location.id;
+
+      item.innerHTML = `
+        <div class="choice-check">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+        </div>
+        <img src="${location.image}" alt="${location.name}">
+        <div class="choice-info">
+          <strong>${location.name}</strong>
+          <p>${location.description}</p>
+        </div>
+      `;
+
+      item.addEventListener("click", () => {
+        selectedLocation = location;
+        document.getElementById("customLocation").value = "";
+
+        document.querySelectorAll(".choice").forEach(choice => {
+          if (choice.parentElement === locationGrid) {
+            choice.classList.remove("selected");
+          }
+        });
+
+        item.classList.add("selected");
+        showToast(`${location.name} selected`);
+      });
+
+      locationGrid.appendChild(item);
+    });
+  }
+
+  function renderCakes() {
+    cakeGrid.innerHTML = "";
+
+    cakes.forEach(cake => {
+      const item = document.createElement("div");
+      item.className = "choice";
+      item.dataset.id = cake.id;
+
+      item.innerHTML = `
+        <div class="choice-check">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+        </div>
+        <img src="${cake.image}" alt="${cake.name}">
+        <div class="choice-info">
+          <strong>${cake.name}</strong>
+          <p>${cake.description}</p>
+        </div>
+      `;
+
+      item.addEventListener("click", () => {
+        selectedCake = cake;
+
+        document.querySelectorAll(".choice").forEach(choice => {
+          if (choice.parentElement === cakeGrid) {
+            choice.classList.remove("selected");
+          }
+        });
+
+        item.classList.add("selected");
+        showToast(`${cake.name} selected`);
+      });
+
+      cakeGrid.appendChild(item);
+    });
+  }
+
+  function saveCelebration() {
+    const answers = getAllAnswers();
+
+    if (answers.preferred_location === "Not selected") {
+      showToast("Please choose or enter a location");
+      return;
+    }
+
+    if (answers.chosen_cake === "Not selected") {
+      showToast("Please choose a cake");
+      return;
+    }
+
+    celebrationSummary.innerHTML = `
+      <div class="summary-item">
+        <div>${icons.location}</div>
+        <div>
+          <strong>Preferred location</strong>
+          <p>${answers.preferred_location}</p>
+        </div>
+      </div>
+
+      <div class="summary-item">
+        <div>${icons.cake}</div>
+        <div>
+          <strong>Chosen cake</strong>
+          <p>${answers.chosen_cake}</p>
+        </div>
+      </div>
+
+      <div class="summary-item">
+        <div>${icons.time}</div>
+        <div>
+          <strong>Celebration time</strong>
+          <p>${answers.celebration_time}</p>
+        </div>
+      </div>
+
+      <div class="summary-item">
+        <div>${icons.guests}</div>
+        <div>
+          <strong>Number of guests</strong>
+          <p>${answers.guest_count}</p>
+        </div>
+      </div>
+
+      <div class="summary-item">
+        <div>${icons.note}</div>
+        <div>
+          <strong>Celebration note</strong>
+          <p>${answers.celebration_note}</p>
+        </div>
+      </div>
+
+      <div class="summary-item">
+        <div>${icons.star}</div>
+        <div>
+          <strong>Selected theme</strong>
+          <p>${answers.selected_theme}</p>
+        </div>
+      </div>
+    `;
+
+    celebrate();
+    showToast("Celebration plan saved");
+  }
+
+  async function sendAllAnswers(button) {
+    const answers = getAllAnswers();
+
+    if (answers.preferred_location === "Not selected") {
+      showToast("Please choose or enter a location");
+      return;
+    }
+
+    if (answers.chosen_cake === "Not selected") {
+      showToast("Please choose a cake");
+      return;
+    }
+
+    const templateParams = {
+      email_type: "Complete birthday celebration answers",
+      ...answers
+    };
+
+    await sendEmail(templateParams, button, "All answers sent to EmailJS");
+  }
+
+  function sendToGmail() {
+    const answers = getAllAnswers();
+    const subject = "Novy-Ann’s Birthday Celebration Answers";
+    const body = createEmailBody(answers);
+
+    const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(GMAIL_RECIPIENT)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+    window.open(gmailUrl, "_blank");
+    showToast("Gmail opened with all answers");
+  }
+
+  function toggleThemePanel() {
+    themePanel.classList.toggle("open");
+  }
+
+  function openThemePanel() {
+    themePanel.classList.add("open");
+  }
+
+  function closeThemePanel() {
+    themePanel.classList.remove("open");
+  }
+
+  function applyPresetTheme(name) {
+    const theme = themes[name];
+
+    selectedTheme = name;
+
+    document.documentElement.style.setProperty("--bg", theme.cream);
+    document.documentElement.style.setProperty("--accent", theme.accent);
+    document.documentElement.style.setProperty("--accent-deep", theme.accentDeep);
+    document.documentElement.style.setProperty("--soft", theme.soft);
+
+    document.getElementById("accentColor").value = theme.accent;
+    document.getElementById("backgroundColor").value = theme.cream;
+
+    showToast(`${name} theme selected`);
+  }
+
+  function applyCustomTheme() {
+    const accent = document.getElementById("accentColor").value;
+    const background = document.getElementById("backgroundColor").value;
+
+    selectedTheme = "Custom theme";
+
+    document.documentElement.style.setProperty("--bg", background);
+    document.documentElement.style.setProperty("--accent", accent);
+    document.documentElement.style.setProperty("--accent-deep", shadeColor(accent, -18));
+    document.documentElement.style.setProperty("--soft", shadeColor(accent, 28));
+
+    showToast("Custom theme selected");
+  }
+
+  function resetTheme() {
+    applyPresetTheme("Dark Brown");
+    showToast("Theme reset");
+  }
+
+  function shadeColor(color, percent) {
+    const num = parseInt(color.replace("#", ""), 16);
+    const amount = Math.round(2.55 * percent);
+    const r = Math.min(255, Math.max(0, (num >> 16) + amount));
+    const g = Math.min(255, Math.max(0, ((num >> 8) & 0x00ff) + amount));
+    const b = Math.min(255, Math.max(0, (num & 0x0000ff) + amount));
+
+    return `#${(1 << 24) + (r << 16) + (g << 8) + b}`.slice(1);
+  }
+
+  function unlockFolder() {
+    if (privacyCode.value === "18") {
+      renderModalNotes();
+      notesModal.classList.add("open");
+      celebrate();
+      showToast("Private folder unlocked");
+    } else {
+      showToast("Incorrect privacy code");
+    }
+  }
+
+  function renderModalNotes() {
+    modalNotes.innerHTML = "";
+
+    notes.forEach((note, index) => {
+      const item = document.createElement("div");
+      item.className = "note";
+      item.style.animationDelay = `${index * .08}s`;
+
+      item.innerHTML = `
+        <div class="note-icon">${icons[note.icon]}</div>
+        <div>
+          <strong></strong>
+          <p></p>
+        </div>
+      `;
+
+      item.querySelector("strong").textContent = note.title;
+      item.querySelector("p").textContent = note.text;
+
+      modalNotes.appendChild(item);
+    });
+  }
+
+  function closeModal() {
+    notesModal.classList.remove("open");
+    privacyCode.value = "";
+  }
+
+  function closeModalAndNext() {
+    closeModal();
+    goToPage(10);
+  }
+
+  function goToPage(pageNumber) {
+    pages.forEach(page => page.classList.remove("active"));
+    document.getElementById(`page${pageNumber}`).classList.add("active");
+
+    currentPage = pageNumber;
+
+    progress.forEach(item => {
+      item.textContent = `Page ${pageNumber} of ${totalPages}`;
+    });
+
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  }
+
+  function nextPage() {
+    if (currentPage < totalPages) {
+      goToPage(currentPage + 1);
+    }
+  }
+
+  function previousPage() {
+    if (currentPage > 1) {
+      goToPage(currentPage - 1);
+    }
+  }
+
+  function celebrate() {
+  const colors = [
+    getComputedStyle(document.documentElement).getPropertyValue("--brown"),
+    getComputedStyle(document.documentElement).getPropertyValue("--brown-deep"),
+    getComputedStyle(document.documentElement).getPropertyValue("--ink"),
+    getComputedStyle(document.documentElement).getPropertyValue("--cream"),
+    "#e63946",
+    "#f4a261",
+    "#2a9d8f",
+    "#457b9d",
+    "#ffb703",
+    "#ffffff"
+  ];
+
+  const confettiCount = 1000;
+
+  for (let i = 0; i < confettiCount; i++) {
+    const piece = document.createElement("div");
+    piece.className = "confetti";
+
+    const width = 6 + Math.random() * 10;
+    const height = 10 + Math.random() * 18;
+
+    piece.style.left = Math.random() * 100 + "vw";
+    piece.style.width = width + "px";
+    piece.style.height = height + "px";
+    piece.style.background = colors[Math.floor(Math.random() * colors.length)];
+    piece.style.opacity = .7 + Math.random() * .3;
+    piece.style.borderRadius = Math.random() > .5 ? "50%" : "3px";
+    piece.style.transform = `rotate(${Math.random() * 360}deg)`;
+
+    piece.style.animationDuration = 2.2 + Math.random() * 3.2 + "s";
+    piece.style.animationDelay = Math.random() * 1.2 + "s";
+
+    document.body.appendChild(piece);
+
+    setTimeout(() => piece.remove(), 7500);
+  }
+}
+
+  function showToast(message) {
+    toast.textContent = message;
+    toast.classList.add("show");
+
+    setTimeout(() => {
+      toast.classList.remove("show");
+    }, 2600);
+  }
+
+  function getNextBirthday() {
+  const now = new Date();
+  let birthday = new Date(now.getFullYear(), birthdayMonth, birthdayDay, 0, 0, 0);
+  const todayStart = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+
+  if (birthday < todayStart) {
+    birthday.setFullYear(now.getFullYear() + 1);
+  }
+  return birthday;
+}
+
+function setDefaultBirthday() {
+  const birthday = getNextBirthday();
+  const year = birthday.getFullYear();
+  const month = String(birthday.getMonth() + 1).padStart(2, "0");
+  const day = String(birthday.getDate()).padStart(2, "0");
+  document.getElementById("birthdayDate").value = `${year}-${month}-${day}`;
+}
+
+function resetBirthday() {
+  setDefaultBirthday();
+  setBirthday();
+  showToast("Countdown reset to November 28");
+}
+function updateCountdown() {
+  if (!targetDate) return;
+
+  const now = new Date();
+
+  // Birthday is today: show the celebration instead of counting
+if (now.getMonth() === targetDate.getMonth() && now.getDate() === targetDate.getDate()) {
+  document.getElementById("days").textContent = "0";
+  document.getElementById("hours").textContent = "00";
+  document.getElementById("minutes").textContent = "00";
+  document.getElementById("seconds").textContent = "00";
+  const h = document.querySelector("#page2 h2");
+  const l = document.querySelector("#page2 .lead");
+  if (h) h.textContent = "Today is the day! 🎂";
+  if (l) l.textContent = "Happy 18th Birthday, Mommy! Today is your birthday.";
+  return;
+}
+
+  let difference = targetDate - now;
+
+  if (difference < 0) {
+    targetDate.setFullYear(targetDate.getFullYear() + 1);
+    difference = targetDate - now;
+  }
+
+  document.getElementById("days").textContent = Math.floor(difference / 86400000);
+  document.getElementById("hours").textContent = String(Math.floor(difference / 3600000) % 24).padStart(2, "0");
+  document.getElementById("minutes").textContent = String(Math.floor(difference / 60000) % 60).padStart(2, "0");
+  document.getElementById("seconds").textContent = String(Math.floor(difference / 1000) % 60).padStart(2, "0");
+}
+
+  let gameRunning = false;
+  let gameScore = 0;
+  let gameTimeLeft = 30;
+  let gameTimer = null;
+  let heartTimer = null;
+  let gameBestScore = 0;
+
+  function startBirthdayGame() {
+    if (gameRunning) return;
+
+    gameRunning = true;
+    gameScore = 0;
+    gameTimeLeft = 30;
+
+    document.getElementById("gameScore").textContent = "0";
+    document.getElementById("gameTime").textContent = "30";
+    document.getElementById("gameMessage").textContent = "Catch the hearts!";
+    document.getElementById("gameStart").style.display = "none";
+
+    gameTimer = setInterval(updateGameTimer, 1000);
+    spawnGameHeart();
+
+    heartTimer = setInterval(spawnGameHeart, 750);
+  }
+
+  function updateGameTimer() {
+    gameTimeLeft--;
+
+    document.getElementById("gameTime").textContent = gameTimeLeft;
+
+    if (gameTimeLeft <= 0) {
+      endBirthdayGame();
+    }
+  }
+
+  function spawnGameHeart() {
+    if (!gameRunning) return;
+
+    const gameArea = document.getElementById("gameArea");
+    const heart = document.createElement("button");
+
+    heart.className = "game-heart";
+    heart.innerHTML = `
+      <svg viewBox="0 0 24 24">
+        <path d="M12 21s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.6-7 10-7 10z"/>
+      </svg>
+    `;
+
+    const isBonus = Math.random() < .2;
+
+    if (isBonus) {
+      heart.classList.add("bonus");
+    }
+
+    const maxX = gameArea.clientWidth - 60;
+    const maxY = gameArea.clientHeight - 60;
+
+    heart.style.left = Math.floor(Math.random() * Math.max(maxX, 1)) + "px";
+    heart.style.top = Math.floor(Math.random() * Math.max(maxY, 1)) + "px";
+
+    heart.addEventListener("click", function () {
+      if (!gameRunning) return;
+
+      gameScore += isBonus ? 3 : 1;
+      document.getElementById("gameScore").textContent = gameScore;
+
+      heart.remove();
+    });
+
+    gameArea.appendChild(heart);
+
+    setTimeout(() => {
+      heart.remove();
+    }, 1400);
+  }
+
+  function endBirthdayGame() {
+    gameRunning = false;
+
+    clearInterval(gameTimer);
+    clearInterval(heartTimer);
+
+    document.querySelectorAll(".game-heart").forEach(heart => heart.remove());
+
+    if (gameScore > gameBestScore) {
+      gameBestScore = gameScore;
+      document.getElementById("gameBest").textContent = gameBestScore;
+    }
+
+    const gameMessage = document.getElementById("gameMessage");
+
+    if (gameScore >= 15) {
+      gameMessage.textContent = `Amazing! You scored ${gameScore} points. Happy birthday, Novy-Ann!`;
+      celebrate();
+    } else {
+      gameMessage.textContent = `You scored ${gameScore} points. Try again for a higher score!`;
+    }
+
+    document.getElementById("gameStart").style.display = "grid";
+  }
+
+  document.addEventListener("keydown", event => {
+    if (event.key === "ArrowRight") nextPage();
+    if (event.key === "ArrowLeft") previousPage();
+
+    if (event.key === "Escape") {
+      closeModal();
+      closeThemePanel();
+    }
+  });
+
+  let targetDate = getNextBirthday();
+  let timer = setInterval(updateCountdown, 1000);
+
+  setDefaultBirthday();
+  renderGallery();
+  renderReasons();
+  renderFriends();
+  renderLocations();
+  renderCakes();
+  updateCountdown();
+
+  (function () {
+  const card = document.querySelector('.tulip-side');
+  if (!card) return;
+
+  let startX, startY, startLeft, startTop, dragging = false;
+
+  card.addEventListener('pointerdown', function (e) {
+    const rect = card.getBoundingClientRect();
+    card.style.position = 'fixed';
+    card.style.transform = 'none';
+    card.style.margin = '0';
+    card.style.right = 'auto';
+    card.style.width = rect.width + 'px';
+    card.style.left = rect.left + 'px';
+    card.style.top = rect.top + 'px';
+
+    startX = e.clientX;
+    startY = e.clientY;
+    startLeft = rect.left;
+    startTop = rect.top;
+    dragging = true;
+    card.classList.add('dragging');
+    card.setPointerCapture(e.pointerId);
+  });
+
+  card.addEventListener('pointermove', function (e) {
+    if (!dragging) return;
+    const maxX = window.innerWidth - card.offsetWidth;
+    const maxY = window.innerHeight - card.offsetHeight;
+    const x = Math.min(Math.max(0, startLeft + e.clientX - startX), maxX);
+    const y = Math.min(Math.max(0, startTop + e.clientY - startY), maxY);
+    card.style.left = x + 'px';
+    card.style.top = y + 'px';
+  });
+
+  function stopDrag(e) {
+    dragging = false;
+    card.classList.remove('dragging');
+    if (card.hasPointerCapture(e.pointerId)) card.releasePointerCapture(e.pointerId);
+  }
+  card.addEventListener('pointerup', stopDrag);
+  card.addEventListener('pointercancel', stopDrag);
+
+  card.addEventListener('dblclick', function () {
+    card.removeAttribute('style');
+  });
+})();
+</script>
+
+</body>
+</html>
